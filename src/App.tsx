@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { CheckCircle2, X } from 'lucide-react';
 import { ApplicationsView } from './components/ApplicationsView';
-import { CommerceSquare3DView } from './components/CommerceSquare3DView';
+import { PlayCanvasCommerceSquareView } from './components/PlayCanvasCommerceSquareView';
 import { DashboardShell } from './components/DashboardShell';
 import { GreatParkView, type SkyBookingItem, type SkyIncidentItem } from './components/GreatParkView';
 import { GrowthTechView } from './components/GrowthTechView';
@@ -1148,7 +1148,7 @@ export default function App() {
       )}
 
       {activeView === 'corridor-3d' && (
-        <CommerceSquare3DView
+        <PlayCanvasCommerceSquareView
           spaces={spaces}
           sios={sios}
           sessions={sioSessions}
