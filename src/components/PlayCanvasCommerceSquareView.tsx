@@ -1,8 +1,8 @@
-import { useState } from 'react';
+import { useState, type ComponentProps } from 'react';
 import { ArrowUpRight, RotateCcw } from 'lucide-react';
 import { CommerceSquare3DView } from './CommerceSquare3DView';
 
-type Props = React.ComponentProps<typeof CommerceSquare3DView>;
+type Props = ComponentProps<typeof CommerceSquare3DView>;
 
 const PLAYCANVAS_RUNTIME_URL = 'https://launch.playcanvas.com/2718416';
 
